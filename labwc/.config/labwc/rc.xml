@@ -48,11 +48,11 @@
     <keybind key="W-k"><action name="ToggleSnapToEdge" direction="up" combine="yes" /></keybind>
 
     <keybind key="W-Tab"><action name="GoToDesktop" to="last" /></keybind>
-    <keybind key="W-C-a"><action name="GoToDesktop" to="left" wrap="yes" /></keybind>
-    <keybind key="W-C-e"><action name="GoToDesktop" to="right" wrap="yes" /></keybind>
+    <keybind key="W-p"><action name="GoToDesktop" to="left" wrap="yes" /></keybind>
+    <keybind key="W-n"><action name="GoToDesktop" to="right" wrap="yes" /></keybind>
 
-    <keybind key="W-n"><action name="NextWindow" /></keybind>
-    <keybind key="W-p"><action name="PreviousWindow" /></keybind>
+    <keybind key="A-Tab"><action name="NextWindow" /></keybind>
+    <keybind key="A-S-Tab"><action name="PreviousWindow" /></keybind>
 
     <keybind key="W-Return"><action name="Execute" command="foot" /></keybind>
     <keybind key="W-d"><action name="Execute" command="bemenu-run -p 'Run a program:'" /></keybind>
