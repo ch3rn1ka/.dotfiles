@@ -31,8 +31,8 @@ bindsym --to-code {
      $mod+y exec menu-mpv
      $mod+Shift+y exec killall mpv
 
-     $mod+grave exec hyprpicker -a ''
-     $mod+Shift+grave exec menu-gruvbox
+     $mod+t exec hyprpicker -a ''
+     $mod+Shift+t exec menu-gruvbox
 
      $mod+g exec get-default-gateway -t
      $mod+Shift+g exec get-default-gateway -c
@@ -63,7 +63,7 @@ bindsym --to-code {
      $mod+9 workspace number 9
      $mod+0 workspace number 10
 
-     $mod+Tab workspace back_and_forth
+     $mod+grave workspace back_and_forth
      $mod+Ctrl+a workspace next
      $mod+Ctrl+e workspace prev
 

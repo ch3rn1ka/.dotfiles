@@ -47,12 +47,12 @@
     <keybind key="W-j"><action name="ToggleSnapToEdge" direction="down" combine="yes" /></keybind>
     <keybind key="W-k"><action name="ToggleSnapToEdge" direction="up" combine="yes" /></keybind>
 
-    <keybind key="W-Tab"><action name="GoToDesktop" to="last" /></keybind>
-    <keybind key="W-p"><action name="GoToDesktop" to="left" wrap="yes" /></keybind>
-    <keybind key="W-n"><action name="GoToDesktop" to="right" wrap="yes" /></keybind>
+    <keybind key="W-`"><action name="GoToDesktop" to="last" /></keybind>
+    <keybind key="W-C-a"><action name="GoToDesktop" to="left" wrap="yes" /></keybind>
+    <keybind key="W-C-e"><action name="GoToDesktop" to="right" wrap="yes" /></keybind>
 
-    <keybind key="A-Tab"><action name="NextWindow" /></keybind>
-    <keybind key="A-S-Tab"><action name="PreviousWindow" /></keybind>
+    <keybind key="W-Tab"><action name="NextWindow" /></keybind>
+    <keybind key="W-S-Tab"><action name="PreviousWindow" /></keybind>
 
     <keybind key="W-Return"><action name="Execute" command="foot" /></keybind>
     <keybind key="W-d"><action name="Execute" command="bemenu-run -p 'Run a program:'" /></keybind>
@@ -60,8 +60,8 @@
     <keybind key="W-["><action name="Execute" command="emacsclient -c -a ''" /></keybind>
     <keybind key="W-]"><action name="Execute" command="emacsclient -c -a '' -e '(eshell)'" /></keybind>
 
-    <keybind key="W-`"><action name="Execute" command="hyprpicker -a ''" /></keybind>
-    <keybind key="W-S-`"><action name="Execute" command="menu-gruvbox" /></keybind>
+    <keybind key="W-t"><action name="Execute" command="hyprpicker -a ''" /></keybind>
+    <keybind key="W-S-t`"><action name="Execute" command="menu-gruvbox" /></keybind>
 
     <keybind key="W-x"><action name="Execute" command="menu-kill -a -s 15" /></keybind>
     <keybind key="W-S-x"><action name="Execute" command="menu-kill" /></keybind>
@@ -70,6 +70,8 @@
     <keybind key="W-S-c"><action name="Execute" command="cliphist wipe" /></keybind>
 
     <keybind key="W-v"><action name="Execute" command="menu-pass -p 'Select a password:'" /></keybind>
+
+    <keybind key="W-n"><action name="Execute" command="mako-toggle-dnd" /></keybind>
 
     <keybind key="W-m"><action name="Execute" command="menu-mpd" /></keybind>
     <keybind key="W-S-m"><action name="Execute" command="mpc clear" /></keybind>
