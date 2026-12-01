@@ -10,7 +10,7 @@ export EDITOR="nvim"
 export VISUAL="nvim"
 export BROWSER='qutebrowser'
 
-# Misc
+# Misc (mostly $HOME cleanup)
 export MAIL="$HOME/Mail"
 export PULSE_COOKIE="$XDG_STATE_HOME/pulse-cookie"
 export DOTFILES="$HOME/.dotfiles"
@@ -24,6 +24,7 @@ export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 export OPAMROOT="$XDG_DATA_HOME/opam"
 export GHCUP_USE_XDG_DIRS=1
 export STACK_XDG=1
+export _JAVA_OPTIONS="-Djava.util.prefs.userRoot=$XDG_DATA_HOME/java -Djava.util.prefs.systemRoot=$XDG_DATA_HOME/java" 
 
 export BEMENU_OPTS="
 --fn \"UbuntuMono Nerd Font 14\" \
