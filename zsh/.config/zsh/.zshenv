@@ -25,6 +25,8 @@ export OPAMROOT="$XDG_DATA_HOME/opam"
 export GHCUP_USE_XDG_DIRS=1
 export STACK_XDG=1
 export _JAVA_OPTIONS="-Djava.util.prefs.userRoot=$XDG_DATA_HOME/java -Djava.util.prefs.systemRoot=$XDG_DATA_HOME/java" 
+export TERMINFO="$XDG_DATA_HOME/terminfo"
+export TERMINFO_DIRS="$XDG_DATA_HOME/terminfo:/usr/share/terminfo"
 
 export BEMENU_OPTS="
 --fn \"UbuntuMono Nerd Font 14\" \
