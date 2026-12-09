@@ -1,5 +1,5 @@
 # A purposefully stripped-down version of swayconf that doesn't autostart any
-# apps. Useful when launching a game on machines where every MB counts.
+# apps. A life saver for my 4Gb laptop sometimes.
 
 ### Variables
 set $mod Mod4

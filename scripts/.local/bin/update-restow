@@ -1,5 +1,5 @@
 #!/bin/sh
-# update-restow - update the system packages and restow the dotfiles dir
+# update-restow - update system packages and restow the dotfiles dir
 
 set -e
 
