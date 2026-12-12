@@ -59,6 +59,16 @@ input "type:touchpad" {
       natural_scroll enabled
       middle_emulation enabled
       drag_lock disabled
+
+      # Uncomment if your touchpad works
+      events disabled
+}
+
+# My touchpad gets recognized as this for no apparent reason.
+# It's broken, so I disabled it. If you're also an unlucky owner of a
+# DELL laptop, you should probably remove the following block.
+input "ImPS/2 Logitech Wheel Mouse" {
+      events disabled
 }
 
 input "type:keyboard" {
