@@ -37,8 +37,6 @@ add_sorted_album()
     cwd="$1"
     list=$(mpc -q ls "$cwd" | sort -V)
 
-    echo "$list" >&2
-
     IFS=$(printf '\n.'); IFS=${IFS%.}
 
     # This will probably trip on special characters like '*'
