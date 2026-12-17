@@ -89,8 +89,8 @@ bindsym --to-code {
      $mod+f fullscreen
      $mod+Control+b border toggle
 
-     $mod+Shift+Space floating toggle
-     $mod+Space focus mode_toggle
+     $mod+Shift+Tab floating toggle
+     $mod+Tab focus mode_toggle
 
      $mod+a focus parent
      $mod+z focus child
