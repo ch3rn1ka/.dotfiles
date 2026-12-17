@@ -59,9 +59,9 @@ add_sorted_album()
 album_choose_song()
 (
     cwd="$1"
-    songs=$(mpc -q ls "$cwd" | sed 's|.*/||' | sort -V)
+    entries=$(mpc -q ls "$cwd" | sed 's|.*/||' | sort -V)
 
-    selection=$(spawn_menu "$songs" 'Choose a file/go down a directory:')
+    selection=$(spawn_menu "$entries" 'Choose a file/go down a directory:')
     selection_path="${cwd:+$cwd/}$selection"
 
     if [ -f "$MUSIC_DIR/$selection_path" ]; then
