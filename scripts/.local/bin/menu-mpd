@@ -6,7 +6,6 @@ set -e
 MUSIC_DIR=$(xdg-user-dir MUSIC)
 PLAYLISTS=$(mpc -q lsplaylists)
 QUEUE=$(mpc -q playlist)
-DATABASE=$(mpc -q ls)
 
 spawn_menu()
 {
@@ -27,7 +26,8 @@ playerctl_make_active()
 
 choose_album()
 {
-    echo $(spawn_menu "$DATABASE" 'Choose an album:')
+    db=$(mpc -q ls)
+    echo $(spawn_menu "$db" 'Choose an album:')
 }
 
 # Add an album to the queue, sorting the tracks alphabetically. May be useful
